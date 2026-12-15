@@ -1,0 +1,52 @@
+url: https://analisemacropro.github.io/nucleos/
+
+template:
+  bootstrap: 5
+  bootswatch: cosmo
+
+home:
+  title: "nucleos: núcleos de inflação do IPCA (metodologia BCB)"
+  links:
+    - text: Nota Técnica BCB nº 57 (dez/2025)
+      href: https://www.bcb.gov.br/content/publicacoes/notastecnicas/NT_57_202512.pdf
+    - text: Análise Macro
+      href: https://analisemacro.com.br/
+
+reference:
+  - title: Coleta e preparação dos dados
+    desc: Baixa o IPCA desagregado do SIDRA/IBGE e identifica os níveis hierárquicos.
+    contents:
+      - get_ipca
+      - group_desc
+  - title: Núcleos por exclusão e agregações
+    desc: EX0, EX1, EX2, EX3, EX-FE, EX3 Serviços e EX3 Industriais.
+    contents:
+      - core_adhoc
+  - title: Núcleos estatísticos
+    desc: Médias aparadas, dupla ponderação e percentil 55.
+    contents:
+      - core_ma
+      - core_ms
+      - core_dp
+      - core_p55
+  - title: Difusão
+    contents:
+      - core_difusao
+  - title: Classificações do IPCA
+    desc: Vetores de componentes usados em cada série, por estrutura do IPCA.
+    contents:
+      - ipca_classes_2020
+      - ipca_classes_2012
+  - title: Utilitários
+    contents:
+      - "%>%"
+
+articles:
+  - title: Guias
+    contents:
+      - metodologia
+
+navbar:
+  structure:
+    left: [intro, reference, articles, news]
+    right: [github]
